@@ -1,0 +1,1 @@
+![](http://i213.photobucket.com/albums/cc199/bluestariha/footer.png~original)
